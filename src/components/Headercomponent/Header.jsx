@@ -5,7 +5,7 @@ import Button from '@mui/material/Button';
 
 import './Header.css';
 import '../../app/globals.css';
-
+import Link from 'next/link';
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -22,7 +22,7 @@ const Header = () => {
 
       {/* Menú al centro */}
       <nav className={`nav ${menuOpen ? 'open' : ''}`}>
-        <a href="#inicio">Galería de arte</a>
+        < Link href="/galeria">Galería de arte</Link>
         <a href="#obras">Sobre nosotros</a>
         <a href="#historia">Soporte</a>
         <a href="#artistas">Membresía</a>
